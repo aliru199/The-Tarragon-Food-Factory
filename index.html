@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The Tarragon Food Factory - Premium event catering services, luxury private party catering, and corporate event caterers.">
+    <meta name="keywords" content="catering services near me, premium event catering, wedding catering, corporate event caterers, luxury private party catering, high-end food catering, professional catering company">
+    <title>The Tarragon Food Factory | Premium Catering Services</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            navy: '#0f172a',
+                            gold: '#d4af37',
+                            lightgold: '#f3e5ab',
+                            dark: '#020617'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-nav {
+            background: rgba(15, 23, 42, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(212, 175, 55, 0.1);
+        }
+        .hero-bg {
+            /* We will set the background image inline via style, referencing the artifact or local image */
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+        .text-glow {
+            text-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+        }
+        .image-hover-zoom {
+            overflow: hidden;
+        }
+        .image-hover-zoom img {
+            transition: transform 0.5s ease;
+        }
+        .image-hover-zoom:hover img {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="bg-brand-dark text-gray-200 font-sans antialiased selection:bg-brand-gold selection:text-brand-navy">
+
+    <!-- Sticky Navigation -->
+    <nav class="fixed w-full z-50 glass-nav transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#" class="font-serif text-2xl font-bold text-white tracking-wider">
+                        The Tarragon <span class="text-brand-gold italic text-xl">Food Factory</span>
+                    </a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#about" class="text-gray-300 hover:text-brand-gold transition-colors duration-300 text-sm tracking-widest uppercase">About</a>
+                    <a href="#services" class="text-gray-300 hover:text-brand-gold transition-colors duration-300 text-sm tracking-widest uppercase">Services</a>
+                    <a href="#menu" class="text-gray-300 hover:text-brand-gold transition-colors duration-300 text-sm tracking-widest uppercase">Menu</a>
+                    <a href="#gallery" class="text-gray-300 hover:text-brand-gold transition-colors duration-300 text-sm tracking-widest uppercase">Gallery</a>
+                    <a href="#contact" class="bg-brand-gold text-brand-navy px-6 py-2.5 rounded hover:bg-yellow-400 transition-all duration-300 text-sm font-semibold tracking-wide uppercase shadow-[0_0_15px_rgba(212,175,55,0.4)]">Book Tasting</a>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button class="text-gray-300 hover:text-white focus:outline-none">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center hero-bg" style="background-image: url('images/hero_bg_1778566356478.png');">
+        <div class="absolute inset-0 bg-gradient-to-b from-brand-navy/80 via-brand-navy/60 to-brand-dark"></div>
+        <div class="relative z-10 text-center px-4 max-w-4xl mx-auto mt-16">
+            <h2 class="text-brand-gold tracking-[0.2em] text-sm md:text-base uppercase mb-6 font-semibold">Premium Event Catering</h2>
+            <h1 class="text-5xl md:text-7xl font-serif font-bold text-white mb-6 leading-tight text-glow">
+                Crafted with Care,<br>
+                <span class="italic font-light">Served with Elegance.</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-300 mb-10 max-w-2xl mx-auto font-light">
+                Elevating your most memorable moments with exquisite taste and unparalleled service.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#contact" class="px-8 py-4 bg-brand-gold text-brand-navy font-semibold rounded hover:bg-yellow-400 transition-all duration-300 shadow-[0_0_20px_rgba(212,175,55,0.4)] tracking-wide uppercase text-sm w-full sm:w-auto">
+                    Get a Custom Quote
+                </a>
+                <a href="#menu" class="px-8 py-4 border border-brand-gold text-brand-gold font-semibold rounded hover:bg-brand-gold hover:text-brand-navy transition-all duration-300 tracking-wide uppercase text-sm w-full sm:w-auto">
+                    Explore Our Menu
+                </a>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <a href="#about" class="text-brand-gold/70 hover:text-brand-gold">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-24 bg-brand-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+                <div class="relative">
+                    <div class="absolute -inset-4 border border-brand-gold/30 rounded transform translate-x-4 translate-y-4"></div>
+                    <img src="images/charcuterie_board_1778566474545.png" alt="Artisanal Charcuterie" class="relative rounded shadow-2xl object-cover h-[500px] w-full filter brightness-90">
+                </div>
+                <div>
+                    <h3 class="text-brand-gold tracking-widest uppercase text-sm font-semibold mb-4">Our Philosophy</h3>
+                    <h2 class="text-4xl md:text-5xl font-serif text-white mb-6">Culinary Artistry in Every Bite</h2>
+                    <p class="text-gray-400 mb-6 leading-relaxed font-light text-lg">
+                        At The Tarragon Food Factory, we believe that exceptional events are built around extraordinary food. Founded on a passion for culinary excellence, we source only the highest quality, freshest ingredients to create dishes that delight the senses.
+                    </p>
+                    <p class="text-gray-400 mb-8 leading-relaxed font-light text-lg">
+                        From intimate gatherings to grand celebrations, our dedicated team provides premium service and an elegant dining experience tailored specifically to your vision.
+                    </p>
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Signature_of_Gordon_Ramsay.svg/1200px-Signature_of_Gordon_Ramsay.svg.png" alt="Chef Signature" class="h-16 opacity-50 filter invert">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-brand-navy border-t border-b border-brand-gold/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h3 class="text-brand-gold tracking-widest uppercase text-sm font-semibold mb-3">What We Do</h3>
+                <h2 class="text-4xl md:text-5xl font-serif text-white">Exceptional Event Services</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <!-- Service 1 -->
+                <div class="group bg-brand-dark border border-brand-gold/20 p-10 rounded hover:border-brand-gold/60 transition-all duration-500 hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-brand-navy rounded-full flex items-center justify-center mb-6 group-hover:bg-brand-gold group-hover:text-brand-navy transition-colors duration-500 text-brand-gold border border-brand-gold/30">
+                        <svg class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
+                    </div>
+                    <h3 class="text-2xl font-serif text-white mb-4">Weddings</h3>
+                    <p class="text-gray-400 font-light leading-relaxed mb-6">
+                        Elegant, bespoke menus designed to make your special day truly unforgettable. We handle every culinary detail with grace.
+                    </p>
+                    <a href="#contact" class="text-brand-gold uppercase text-xs tracking-widest font-semibold hover:text-white transition-colors flex items-center gap-2">
+                        Plan Your Wedding <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                    </a>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="group bg-brand-dark border border-brand-gold/20 p-10 rounded hover:border-brand-gold/60 transition-all duration-500 hover:-translate-y-2 relative overflow-hidden">
+                    <div class="absolute inset-0 bg-gradient-to-br from-brand-gold/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    <div class="relative z-10">
+                        <div class="w-16 h-16 bg-brand-navy rounded-full flex items-center justify-center mb-6 group-hover:bg-brand-gold group-hover:text-brand-navy transition-colors duration-500 text-brand-gold border border-brand-gold/30">
+                            <svg class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                        </div>
+                        <h3 class="text-2xl font-serif text-white mb-4">Corporate Events</h3>
+                        <p class="text-gray-400 font-light leading-relaxed mb-6">
+                            Impress clients and colleagues with sophisticated catering that reflects the high standards of your business.
+                        </p>
+                        <a href="#contact" class="text-brand-gold uppercase text-xs tracking-widest font-semibold hover:text-white transition-colors flex items-center gap-2">
+                            Request Quote <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="group bg-brand-dark border border-brand-gold/20 p-10 rounded hover:border-brand-gold/60 transition-all duration-500 hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-brand-navy rounded-full flex items-center justify-center mb-6 group-hover:bg-brand-gold group-hover:text-brand-navy transition-colors duration-500 text-brand-gold border border-brand-gold/30">
+                        <svg class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path></svg>
+                    </div>
+                    <h3 class="text-2xl font-serif text-white mb-4">Private Parties</h3>
+                    <p class="text-gray-400 font-light leading-relaxed mb-6">
+                        From luxury dinner parties to anniversary celebrations, we create an exclusive dining experience in your own space.
+                    </p>
+                    <a href="#contact" class="text-brand-gold uppercase text-xs tracking-widest font-semibold hover:text-white transition-colors flex items-center gap-2">
+                        Book Your Chef <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-24 bg-brand-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 border-b border-brand-gold/20 pb-8">
+                <div>
+                    <h3 class="text-brand-gold tracking-widest uppercase text-sm font-semibold mb-3">Culinary Delights</h3>
+                    <h2 class="text-4xl md:text-5xl font-serif text-white">Signature Dishes</h2>
+                </div>
+                <p class="text-gray-400 max-w-md mt-4 md:mt-0 font-light">
+                    A selection of our most requested creations. Prices are indicative and customized based on event scale and seasonal availability.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                <!-- Column 1 -->
+                <div class="space-y-12">
+                    <!-- Category -->
+                    <div>
+                        <h3 class="text-2xl font-serif text-brand-lightgold mb-6 flex items-center gap-4">
+                            <span class="w-8 h-[1px] bg-brand-gold"></span> Appetizers
+                        </h3>
+                        <div class="space-y-8">
+                            <div class="group cursor-pointer">
+                                <div class="flex justify-between items-baseline mb-2">
+                                    <h4 class="text-lg font-serif text-white group-hover:text-brand-gold transition-colors">Artisan Charcuterie Grazing Board</h4>
+                                    <span class="text-brand-gold font-serif">$$$</span>
+                                </div>
+                                <div class="w-full border-b border-dotted border-gray-600 mb-2"></div>
+                                <p class="text-sm text-gray-400 font-light">Imported cheeses, cured meats, fresh honeycomb, house-made preserves.</p>
+                            </div>
+                            
+                            <div class="group cursor-pointer">
+                                <div class="flex justify-between items-baseline mb-2">
+                                    <h4 class="text-lg font-serif text-white group-hover:text-brand-gold transition-colors">Truffled Mushroom Arancini</h4>
+                                    <span class="text-brand-gold font-serif">$$</span>
+                                </div>
+                                <div class="w-full border-b border-dotted border-gray-600 mb-2"></div>
+                                <p class="text-sm text-gray-400 font-light">Crispy risotto balls stuffed with wild mushrooms and mozzarella, roasted garlic aioli.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Category -->
+                    <div>
+                        <h3 class="text-2xl font-serif text-brand-lightgold mb-6 mt-12 flex items-center gap-4">
+                            <span class="w-8 h-[1px] bg-brand-gold"></span> Main Courses
+                        </h3>
+                        <div class="space-y-8">
+                            <div class="group cursor-pointer">
+                                <div class="flex justify-between items-baseline mb-2">
+                                    <h4 class="text-lg font-serif text-white group-hover:text-brand-gold transition-colors">Herb-Crusted Rack of Lamb</h4>
+                                    <span class="text-brand-gold font-serif">$$$$</span>
+                                </div>
+                                <div class="w-full border-b border-dotted border-gray-600 mb-2"></div>
+                                <p class="text-sm text-gray-400 font-light">Succulent roasted lamb, fresh tarragon and rosemary crust, port wine reduction.</p>
+                            </div>
+
+                            <div class="group cursor-pointer">
+                                <div class="flex justify-between items-baseline mb-2">
+                                    <h4 class="text-lg font-serif text-white group-hover:text-brand-gold transition-colors">Seared Sea Scallops</h4>
+                                    <span class="text-brand-gold font-serif">$$$$</span>
+                                </div>
+                                <div class="w-full border-b border-dotted border-gray-600 mb-2"></div>
+                                <p class="text-sm text-gray-400 font-light">Jumbo scallops, creamy saffron risotto, drizzled with white truffle oil.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Column 2 (Image + Desserts) -->
+                <div class="space-y-12 flex flex-col justify-between">
+                    <div class="relative h-[300px] w-full rounded overflow-hidden">
+                        <img src="images/lamb_dish_1778566415574.png" alt="Herb-Crusted Rack of Lamb" class="absolute inset-0 w-full h-full object-cover filter brightness-90 hover:scale-105 transition-transform duration-700">
+                    </div>
+
+                    <div>
+                        <h3 class="text-2xl font-serif text-brand-lightgold mb-6 flex items-center gap-4">
+                            <span class="w-8 h-[1px] bg-brand-gold"></span> Desserts
+                        </h3>
+                        <div class="space-y-8">
+                            <div class="group cursor-pointer">
+                                <div class="flex justify-between items-baseline mb-2">
+                                    <h4 class="text-lg font-serif text-white group-hover:text-brand-gold transition-colors">Dark Chocolate Tart</h4>
+                                    <span class="text-brand-gold font-serif">$$</span>
+                                </div>
+                                <div class="w-full border-b border-dotted border-gray-600 mb-2"></div>
+                                <p class="text-sm text-gray-400 font-light">Valrhona chocolate ganache, sea salt caramel, gold leaf garnish.</p>
+                            </div>
+
+                            <div class="group cursor-pointer">
+                                <div class="flex justify-between items-baseline mb-2">
+                                    <h4 class="text-lg font-serif text-white group-hover:text-brand-gold transition-colors">Lemon Basil Panna Cotta</h4>
+                                    <span class="text-brand-gold font-serif">$$</span>
+                                </div>
+                                <div class="w-full border-b border-dotted border-gray-600 mb-2"></div>
+                                <p class="text-sm text-gray-400 font-light">Silky vanilla cream infused with fresh basil, topped with meyer lemon curd.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-16 text-center">
+                <a href="#" class="inline-block px-8 py-4 border border-brand-gold text-brand-gold font-semibold rounded hover:bg-brand-gold hover:text-brand-navy transition-all duration-300 tracking-wide uppercase text-sm">
+                    Download Full Menu (PDF)
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-2 bg-brand-navy">
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-0">
+            <div class="h-64 sm:h-80 image-hover-zoom relative cursor-pointer">
+                <img src="images/lamb_dish_1778566415574.png" alt="Gallery Image 1" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-brand-navy/60 opacity-0 hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                    <span class="text-white font-serif italic text-xl">Main Courses</span>
+                </div>
+            </div>
+            <div class="h-64 sm:h-80 image-hover-zoom relative cursor-pointer">
+                <img src="images/charcuterie_board_1778566474545.png" alt="Gallery Image 2" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-brand-navy/60 opacity-0 hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                    <span class="text-white font-serif italic text-xl">Appetizers</span>
+                </div>
+            </div>
+            <div class="h-64 sm:h-80 image-hover-zoom relative cursor-pointer">
+                <img src="images/scallops_dish_1778566607228.png" alt="Gallery Image 3" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-brand-navy/60 opacity-0 hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                    <span class="text-white font-serif italic text-xl">Seafood</span>
+                </div>
+            </div>
+            <div class="h-64 sm:h-80 image-hover-zoom relative cursor-pointer">
+                <!-- Using hero bg for gallery filler -->
+                <img src="images/hero_bg_1778566356478.png" alt="Gallery Image 4" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-brand-navy/60 opacity-0 hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                    <span class="text-white font-serif italic text-xl">Events</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-24 bg-brand-dark border-t border-brand-gold/10">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <svg class="w-12 h-12 mx-auto text-brand-gold/50 mb-8" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+            <h2 class="text-3xl md:text-4xl font-serif text-white mb-6 leading-relaxed">
+                "The Tarragon Food Factory surpassed all our expectations. The food was not only exquisite to taste but presented like a work of art. Our guests are still talking about the lamb!"
+            </h2>
+            <div class="flex items-center justify-center gap-4 mt-8">
+                <div class="w-12 h-12 bg-brand-gold rounded-full flex items-center justify-center text-brand-navy font-bold text-xl">E</div>
+                <div class="text-left">
+                    <p class="text-white font-semibold">Eleanor & James</p>
+                    <p class="text-brand-gold text-sm">Wedding Clients</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Booking Section -->
+    <section id="contact" class="py-24 bg-brand-navy relative overflow-hidden">
+        <div class="absolute -right-64 -top-64 w-[500px] h-[500px] bg-brand-gold/5 rounded-full blur-3xl"></div>
+        <div class="absolute -left-64 -bottom-64 w-[500px] h-[500px] bg-brand-gold/5 rounded-full blur-3xl"></div>
+        
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-12">
+                <h3 class="text-brand-gold tracking-widest uppercase text-sm font-semibold mb-3">Inquiries</h3>
+                <h2 class="text-4xl md:text-5xl font-serif text-white">Book Your Tasting</h2>
+                <p class="text-gray-400 mt-4 font-light">Tell us about your upcoming event, and we will craft a proposal tailored to your needs.</p>
+            </div>
+
+            <form class="bg-brand-dark p-8 md:p-12 rounded-lg border border-brand-gold/20 shadow-2xl">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-gray-400 mb-2">Full Name</label>
+                        <input type="text" id="name" class="w-full bg-brand-navy border border-gray-700 rounded px-4 py-3 text-white focus:outline-none focus:border-brand-gold focus:ring-1 focus:ring-brand-gold transition-colors" placeholder="John Doe">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-400 mb-2">Email Address</label>
+                        <input type="email" id="email" class="w-full bg-brand-navy border border-gray-700 rounded px-4 py-3 text-white focus:outline-none focus:border-brand-gold focus:ring-1 focus:ring-brand-gold transition-colors" placeholder="john@example.com">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                    <div>
+                        <label for="date" class="block text-sm font-medium text-gray-400 mb-2">Event Date</label>
+                        <input type="date" id="date" class="w-full bg-brand-navy border border-gray-700 rounded px-4 py-3 text-white focus:outline-none focus:border-brand-gold focus:ring-1 focus:ring-brand-gold transition-colors style-date">
+                    </div>
+                    <div>
+                        <label for="guests" class="block text-sm font-medium text-gray-400 mb-2">Estimated Guest Count</label>
+                        <select id="guests" class="w-full bg-brand-navy border border-gray-700 rounded px-4 py-3 text-white focus:outline-none focus:border-brand-gold focus:ring-1 focus:ring-brand-gold transition-colors">
+                            <option value="">Select an option</option>
+                            <option value="1-50">1 - 50</option>
+                            <option value="51-150">51 - 150</option>
+                            <option value="151-300">151 - 300</option>
+                            <option value="300+">300+</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="mb-8">
+                    <label for="message" class="block text-sm font-medium text-gray-400 mb-2">Event Details & Preferences</label>
+                    <textarea id="message" rows="4" class="w-full bg-brand-navy border border-gray-700 rounded px-4 py-3 text-white focus:outline-none focus:border-brand-gold focus:ring-1 focus:ring-brand-gold transition-colors" placeholder="Tell us about the occasion, venue, and any dietary requirements..."></textarea>
+                </div>
+
+                <button type="submit" class="w-full bg-brand-gold text-brand-navy font-bold rounded py-4 uppercase tracking-widest hover:bg-yellow-400 transition-colors shadow-[0_0_15px_rgba(212,175,55,0.2)]">
+                    Submit Inquiry
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#050b14] py-12 border-t border-brand-gold/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div class="col-span-1 md:col-span-2">
+                    <a href="#" class="font-serif text-2xl font-bold text-white tracking-wider block mb-4">
+                        The Tarragon <span class="text-brand-gold italic">Food Factory</span>
+                    </a>
+                    <p class="text-gray-400 font-light text-sm max-w-sm mb-6">
+                        Premium event catering, luxury private party catering, and corporate event caterers dedicated to culinary perfection.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-brand-gold transition-colors"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/></svg></a>
+                        <a href="#" class="text-gray-400 hover:text-brand-gold transition-colors"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+                        <a href="#" class="text-gray-400 hover:text-brand-gold transition-colors"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-white font-serif mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#about" class="text-sm text-gray-400 hover:text-brand-gold transition-colors">About Us</a></li>
+                        <li><a href="#services" class="text-sm text-gray-400 hover:text-brand-gold transition-colors">Services</a></li>
+                        <li><a href="#menu" class="text-sm text-gray-400 hover:text-brand-gold transition-colors">Sample Menu</a></li>
+                        <li><a href="#contact" class="text-sm text-gray-400 hover:text-brand-gold transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-white font-serif mb-4">Contact Info</h4>
+                    <ul class="space-y-2">
+                        <li class="text-sm text-gray-400">123 Culinary Lane</li>
+                        <li class="text-sm text-gray-400">Flavor Town, FT 12345</li>
+                        <li class="text-sm text-gray-400 mt-2">info@tarragonfoodfactory.com</li>
+                        <li class="text-sm text-brand-gold font-semibold">(555) 123-4567</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="pt-8 border-t border-gray-800 text-center flex flex-col md:flex-row justify-between items-center">
+                <p class="text-xs text-gray-500 mb-4 md:mb-0">&copy; 2026 The Tarragon Food Factory. All rights reserved.</p>
+                <div class="text-xs text-gray-500 space-x-4">
+                    <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                    <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script to fix date input color on mobile/safari and sticky nav styling -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const nav = document.querySelector('nav');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    nav.classList.add('shadow-lg');
+                    nav.style.borderBottomColor = 'rgba(212, 175, 55, 0.3)';
+                } else {
+                    nav.classList.remove('shadow-lg');
+                    nav.style.borderBottomColor = 'rgba(212, 175, 55, 0.1)';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
